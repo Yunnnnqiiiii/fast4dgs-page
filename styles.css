@@ -111,15 +111,45 @@ figcaption b {color:#2a3040;font-weight:610}
 .text-link {display:inline-flex;gap:6px;color:var(--blue);font-size:15px;font-weight:560;letter-spacing:-.013em}
 .text-link:hover {text-decoration:underline;text-underline-offset:.26em}
 .text-link .icon {width:16px}
-.section h3.subhead {margin-top:60px}
-.table-scroll {margin:24px 0 16px;overflow:auto;border:1px solid var(--line);border-radius:14px}
-table {border-spacing:0;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-size:16px;letter-spacing:-.01em}
-td,th {padding:17px 22px}
-th {font-weight:580;text-align:left;background:white}
-thead th {text-align:right;font-size:14px;color:var(--text);background:var(--pale)}
-th:first-child {position:sticky;left:0;text-align:left}
-tbody :is(th,td) {border-top:1px solid var(--line)}
-td:nth-child(3) {color:var(--blue);font-weight:600}
+#benchmarks {margin-top:clamp(42px,5vw,60px);scroll-margin-top:12px}
+.bench-head {display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px}
+.section .bench-head h3 {margin:0;color:var(--ink)}
+.bench-head .circle {width:34px;height:34px;flex-shrink:0}
+.paper-table {display:block;border:1px solid var(--line);padding:18px;border-radius:15px;cursor:zoom-in}
+.paper-table:hover {border-color:#adbaf8}
+.paper-table img {width:100%}
+@media (min-width:1051px) {
+  .table-text {position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+}
+@media (max-width:1050px) {
+  .paper-table {display:none}
+  .table-scroll {--method-w:130px;overflow-x:auto;scroll-padding-inline-start:var(--method-w);border:1px solid var(--line);border-radius:12px}
+  .table-scroll table {border-spacing:0;table-layout:fixed;width:1192px;font-variant-numeric:tabular-nums;text-align:center;white-space:nowrap;font-size:13px}
+  .method-col {width:var(--method-w)}
+  .table-scroll :is(th,td) {padding:10px 1px;background:white}
+  .table-scroll th {font-weight:560}
+  .table-scroll thead th {background:var(--pale);font-size:12px}
+  .table-scroll thead tr + tr th {color:var(--text)}
+  .table-scroll [scope=colgroup] {font-size:14px;scroll-snap-align:start}
+  .table-scroll :is(tbody tr,thead tr + tr)>* {border-top:1px solid var(--line)}
+  .table-scroll :is([scope=colgroup],thead tr + tr th:nth-child(6n+1),td:nth-child(6n+2)) {border-left:1px solid var(--line)}
+  .table-scroll :is([rowspan],[scope=row]) {text-align:left;position:sticky;left:0;padding-inline:8px;white-space:normal;box-shadow:1px 0 var(--line)}
+  .table-scroll tbody tr:last-child>* {background:#f1f5ff;border-top:1px solid #bac6ed}
+  .table-scroll strong {font-weight:760}
+  .table-scroll u,#table-note u {text-underline-offset:2px}
+  #table-note {margin:12px 3px 0;color:var(--text);font-size:13px;line-height:1.6}
+  #table-note b {color:var(--ink)}
+}
+@media (max-width:600px) {
+  .table-scroll {--method-w:84px;scroll-snap-type:x proximity}
+  .table-scroll table {width:max(840px,calc(300% - 2 * var(--method-w)));font-size:11.5px;letter-spacing:-.02em}
+  .table-scroll thead tr + tr th {font-size:10.5px;letter-spacing:-.035em}
+  .table-scroll :is([rowspan],[scope=row]) {padding-inline:4px;font-size:11px}
+  .table-scroll [scope=colgroup] {font-size:13px}
+}
+@media (max-width:374px) {
+  .table-scroll {scroll-snap-type:none}
+}
 .comparisons {display:grid;grid-template-columns:1.75fr 1fr;gap:26px;margin-top:44px}
 .comparisons .figure {height:clamp(280px,29vw,355px);grid-template-rows:minmax(0,1fr)}
 .cite-heading {margin-bottom:22px;gap:12px}
@@ -138,7 +168,6 @@ code {font:inherit}
   .two-col {grid-template-columns:.94fr 1fr}
   .method {grid-template-columns:1fr 1fr}
   .section p {font-size:16px}
-  td,th {padding-inline:16px}
 }
 @media (min-width:961px) and (max-width:1070px) {
   .affiliations {max-width:900px;gap:0 12px;font-size:12.5px}
@@ -183,10 +212,6 @@ code {font:inherit}
   .button {font-size:14px;min-height:44px;padding:0 17px;gap:7px}
   .section {padding-block:45px}
   .section h2 {margin-bottom:20px}
-  .table-scroll {font-size:14px}
-  th,td {font-size:14px;padding:14px 13px}
-  thead th {font-size:13px}
-  th:first-child {box-shadow:1px 0 var(--line)}
   .comparisons {grid-template-columns:1fr;gap:23px}
   .comparisons .figure {height:auto;grid-template-rows:auto}
   .cite-heading h2 {margin:0}
@@ -202,7 +227,6 @@ code {font:inherit}
   .authors li:nth-last-child(2) {margin-left:16px}
   .authors li:nth-child(5) {margin-right:16px}
   .affiliations {max-width:385px;font-size:12px}
-  .section h3.subhead {margin-top:42px}
   .section p {font-size:15px}
   .section h2 {font-size:34px}
   .section h3 {font-size:21px}

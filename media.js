@@ -13,6 +13,7 @@ const chapters = [...scenes,optimizer].sort((a,b) => a.at-b.at);
 const figures = [
   {id:'convergence', title:'Convergence on Corgi', label:'Figure 1', file:'teaser.png', alt:'On Corgi, the four views at 0.1, 1, 4 and 8 minutes score 22.30, 27.58, 28.93 and 29.30 dB. Fast4DGS averages 29.25 dB at 8 minutes. SharpTimeGS averages 29.21 dB at 45 minutes.'},
   {id:'hessian', title:'Hessian structure', label:'Figure 2', file:'4dgs2.png', alt:'Normalized Hessian magnitudes. The global matrix is sparse. Within a Gaussian, the strongest interactions group into motion, shape and color.'},
+  {id:'table1', title:'Benchmark results', label:'Table 1', file:'table1.png', alt:'Quantitative comparison of ten methods on Neural3DV, Meeting Room and SelfCap. Bold and underlined numbers mark the best and second-best results.'},
   {id:'comparison', title:'Test-view comparisons', label:'Figure 3', file:'comp1.png', alt:'Ground truth and six methods on SelfCap, Meeting Room and Neural3DV, with PSNR, training time and detail crops.'},
   {id:'detail', title:'Detail crops', label:'Figure 6', file:'cam2.png', alt:'Enlarged details of a face, headset and corgi across five methods and ground truth.'}
 ];
