@@ -1,0 +1,9 @@
+.DS_Store
+*.zip
+.env
+.env.*
+# Local paper copy and unused exports from the earlier viewer
+/assets/fast4dgs.pdf
+/assets/scenes/*/preview.mp4
+/assets/scenes/*/excerpt-preview.mp4
+/assets/scenes/optimizer/*.webp
