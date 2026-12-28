@@ -60,7 +60,6 @@
 .race-end {font-size:13px;margin-right:8px}
 .race-controls a {margin-left:auto;gap:6px;white-space:nowrap;color:var(--blue);font-size:14px;font-weight:550}
 .race-controls a:hover {text-decoration:underline;text-underline-offset:3px}
-.summary .text-link {margin-top:20px}
 @media(min-width:961px) {
   .hero {padding:clamp(20px,2.6vh,36px) 0 clamp(24px,3vh,40px)}
   .actions {margin-top:18px}
