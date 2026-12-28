@@ -64,7 +64,6 @@ svg {display:block}
 .venue::after {transform:scaleX(-1)}
 h1 {font-weight:inherit}
 .project {display:block;font-size:clamp(78px,7.1vw,106px);font-weight:760;letter-spacing:-.048em;margin:12px 0 10px;line-height:1.02;padding-right:.06em}
-.project span:first-child {background:linear-gradient(110deg,#1c67fb 6%,#354bfa 46%,#6145e9 98%);color:transparent;background-clip:text;-webkit-background-clip:text;padding-right:.04em;margin-right:-.04em}
 .title {display:block;font-size:clamp(28px,2.86vw,42px);line-height:1.16;font-weight:500;letter-spacing:-.036em;text-wrap:balance}
 .authors,.affiliations,.correspondence {display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;list-style:none;padding:0;margin-inline:auto}
 .authors {margin-top:24px;gap:6px 21px;font-size:clamp(16px,1.28vw,18px);line-height:1.45;font-weight:500;letter-spacing:-.01em}
@@ -238,6 +237,5 @@ code {font:inherit}
   *,*::before,*::after {transition:none!important;animation:none!important}
 }
 @media (forced-colors:active) {
-  .project span:first-child {color:CanvasText}
   .splat {display:none}
 }
